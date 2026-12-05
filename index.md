@@ -4,23 +4,23 @@ title: CHEK2 Daily News
 ---
 
 <!--LATEST_REPORT-->
-# CHEK2 Daily Report — 2026-11-03
+# CHEK2 Daily Report — 2026-12-05
 
 ## TL;DR
 
-Two new items today, neither of which changes the established CHEK2 risk baseline. A Canadian study of rapid genetic testing at breast cancer diagnosis (panel included CHEK2) found decision regret is uncommon one year later — useful reassurance for carriers navigating testing at diagnosis — and a JAAD Case Reports case describes the first reported identification of a pathogenic CHEK2 c.1100delC variant following a subungual melanoma diagnosis, adding an anecdotal data point to the still-weak CHEK2–melanoma association.
+Two new publications today, neither of which changes the established CHEK2 risk baseline. The more notable is one of the largest hereditary-cancer germline studies yet from Latin America: in 1,500 Mexican individuals with suspected hereditary cancer, CHEK2 was among the five most frequently altered genes alongside BRCA1, BRCA2, MLH1, and CDKN2A — reinforcing that CHEK2 is a major contributor across populations, not just those of European ancestry. A second study mapped homologous recombination repair gene alterations (including CHEK2) in rare cutaneous adnexal carcinomas, with implications mainly for tumor testing rather than carriers.
 
 ## New Research Publications
 
-**2026-11-01 — "Decision regret following rapid genetic testing at the time of breast cancer diagnosis" — *Cancer***
+**2026-11-25 — "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study" — *The Lancet Regional Health – Americas***
 
-Among 871 Canadian women offered rapid multi-gene panel testing (BRCA1/2, CDH1, PALB2, PTEN, STK11, TP53, ATM, and CHEK2) at the time of breast cancer diagnosis, 9.5% carried a pathogenic variant, and only 7.9% reported any decision regret one year later (92.1% reported none). Regret was higher in women from racialized groups (13.4% vs 4.4% in White women) and in those with a positive BRCA1/BRCA2 result; regret was not specifically elevated for CHEK2-positive results. For CHEK2 carriers, this supports that learning one's status at diagnosis is generally well tolerated, while underscoring the value of follow-up counseling for higher-regret groups.
-Link: https://pubmed.ncbi.nlm.nih.gov/42967224/ (PMID: 42967224, DOI: 10.1002/cncr.70663)
+Researchers at Mexico's National Cancer Institute performed germline multigene panel testing (263- or 322-gene panels) in 1,500 individuals referred for suspected hereditary cancer between 2016 and 2018. Pathogenic or likely pathogenic variants were found in 23.2% of participants (368 variants across 40 genes), and BRCA1, BRCA2, CHEK2, MLH1, and CDKN2A were the most frequently altered genes, with 20 genes accounting for 93.2% of all findings; a targeted screen also confirmed the BRCA1 ex9-12del founder variant in 14.6% of those tested. For CHEK2 carriers, the takeaway is that CHEK2 ranks among the top hereditary cancer genes in an underrepresented Latin American population, supporting the generalizability of CHEK2-associated risk beyond European-ancestry cohorts — this is confirmatory epidemiology rather than a change to risk estimates (truncating variants ~2–2.7x breast cancer OR, 20–30% lifetime breast risk; I157T/S428F low-penetrance OR ~1.3; ~2x prostate risk).
+Link: https://pubmed.ncbi.nlm.nih.gov/43135357/ (PMID: 43135357, DOI: 10.1016/j.lana.2026.101705)
 
-**2026-10 — "Subungual melanoma leading to identification of a pathogenic CHEK2 variant" — *JAAD Case Reports*** (case report; published online Oct 2026, not previously reported)
+**2026-11-18 — "Homologous recombination repair gene alterations occur across cutaneous adnexal carcinoma subtypes: a genomic cohort analysis, scoping review, and case report" — *Frontiers in Oncology***
 
-University of Michigan dermatologists report a 68-year-old woman diagnosed with subungual (under-the-nail) melanoma whose family history (sister with metastatic breast cancer at 44) prompted panel testing, which revealed the Northern European founder truncating variant CHEK2 c.1100delC (p.T367Mfs*15) — the first reported case of a pathogenic CHEK2 variant identified after a subungual melanoma diagnosis. This is a single case report and does not establish subungual melanoma as a CHEK2-associated cancer; the broader evidence for any CHEK2–melanoma link remains limited and inconsistent, so this should not change screening practice for carriers. It does illustrate the practical value of family-history-guided genetic evaluation after unusual cancer presentations.
-Link: https://jaadcasereports.org/article/S2352-5126(26)00620-X/pdf
+A Washington University team combined a Tempus database cohort (81 patients with rare skin adnexal carcinomas) with a scoping review to estimate how often homologous recombination repair (HRR) genes — ATM, CHEK2, PALB2, BRCA1, BRCA2, RAD51 — are altered in these tumors. About 24.7% of tumors carried at least one somatic HRR mutation (up to 50% of sebaceous adenocarcinomas), and 13.9% of patients with germline data carried an HRR variant; across the literature cases BRCA1, BRCA2, and ATM predominated. CHEK2 was one of the HRR genes assessed rather than a leading hit, and the clinical relevance is the suggestion that HRR testing (and possibly PARP-inhibitor sensitivity) may matter in advanced adnexal carcinomas — this does not change germline CHEK2 carrier management.
+Link: https://pubmed.ncbi.nlm.nih.gov/43128647/ (PMID: 43128647, DOI: 10.3389/fonc.2026.2014671)
 <!--END_LATEST_REPORT-->
 
 ## Report Archive
