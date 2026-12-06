@@ -4,23 +4,18 @@ title: CHEK2 Daily News
 ---
 
 <!--LATEST_REPORT-->
-# CHEK2 Daily Report — 2026-12-05
+# CHEK2 Daily Report — 2026-12-06
 
 ## TL;DR
 
-Two new publications today, neither of which changes the established CHEK2 risk baseline. The more notable is one of the largest hereditary-cancer germline studies yet from Latin America: in 1,500 Mexican individuals with suspected hereditary cancer, CHEK2 was among the five most frequently altered genes alongside BRCA1, BRCA2, MLH1, and CDKN2A — reinforcing that CHEK2 is a major contributor across populations, not just those of European ancestry. A second study mapped homologous recombination repair gene alterations (including CHEK2) in rare cutaneous adnexal carcinomas, with implications mainly for tumor testing rather than carriers.
+No brand-new publications surfaced in the last 48 hours, but one relevant study missed by earlier runs was recovered today: a 600-patient series from Northeastern Poland in which CHEK2 was the most frequently altered hereditary breast cancer gene (11.2% of patients) — though largely driven by the low-penetrance missense founder variant c.470T>C (p.Ile157Thr) rather than higher-risk truncating variants. The findings are consistent with the established baseline and do not change carrier management.
 
 ## New Research Publications
 
-**2026-11-25 — "The genomic landscape of hereditary cancer in 1,500 Mexican individuals using pan-cancer sequencing panels: a single-center cross-sectional study" — *The Lancet Regional Health – Americas***
+**2026-11-21 — "Prevalence and Spectrum of Germline Pathogenic Variants in BRCA1, BRCA2, CHEK2, and PALB2 in Women with Breast Cancer from Northeastern Poland" — *Current Issues in Molecular Biology*** *(catch-up item — published online 2026-11-21, missed in previous runs)*
 
-Researchers at Mexico's National Cancer Institute performed germline multigene panel testing (263- or 322-gene panels) in 1,500 individuals referred for suspected hereditary cancer between 2016 and 2018. Pathogenic or likely pathogenic variants were found in 23.2% of participants (368 variants across 40 genes), and BRCA1, BRCA2, CHEK2, MLH1, and CDKN2A were the most frequently altered genes, with 20 genes accounting for 93.2% of all findings; a targeted screen also confirmed the BRCA1 ex9-12del founder variant in 14.6% of those tested. For CHEK2 carriers, the takeaway is that CHEK2 ranks among the top hereditary cancer genes in an underrepresented Latin American population, supporting the generalizability of CHEK2-associated risk beyond European-ancestry cohorts — this is confirmatory epidemiology rather than a change to risk estimates (truncating variants ~2–2.7x breast cancer OR, 20–30% lifetime breast risk; I157T/S428F low-penetrance OR ~1.3; ~2x prostate risk).
-Link: https://pubmed.ncbi.nlm.nih.gov/43135357/ (PMID: 43135357, DOI: 10.1016/j.lana.2026.101705)
-
-**2026-11-18 — "Homologous recombination repair gene alterations occur across cutaneous adnexal carcinoma subtypes: a genomic cohort analysis, scoping review, and case report" — *Frontiers in Oncology***
-
-A Washington University team combined a Tempus database cohort (81 patients with rare skin adnexal carcinomas) with a scoping review to estimate how often homologous recombination repair (HRR) genes — ATM, CHEK2, PALB2, BRCA1, BRCA2, RAD51 — are altered in these tumors. About 24.7% of tumors carried at least one somatic HRR mutation (up to 50% of sebaceous adenocarcinomas), and 13.9% of patients with germline data carried an HRR variant; across the literature cases BRCA1, BRCA2, and ATM predominated. CHEK2 was one of the HRR genes assessed rather than a leading hit, and the clinical relevance is the suggestion that HRR testing (and possibly PARP-inhibitor sensitivity) may matter in advanced adnexal carcinomas — this does not change germline CHEK2 carrier management.
-Link: https://pubmed.ncbi.nlm.nih.gov/43128647/ (PMID: 43128647, DOI: 10.3389/fonc.2026.2014671)
+Researchers genotyped 600 consecutive women with breast cancer (2021–2023) for recurrent variants in BRCA1, BRCA2, CHEK2, and PALB2 and found pathogenic germline variants in 18.3% overall; CHEK2 was the most frequently altered gene at 11.2%, ahead of BRCA1 (6.0%), with BRCA2 and PALB2 rare (~1% each). Critically, the CHEK2 predominance was driven by the low-penetrance missense variant c.470T>C (p.Ile157Thr), which accounted for 68.7% of CHEK2-positive cases (7.67% of the whole cohort), while truncating variants c.1100delC (p.Thr367Metfs*15), c.444+1G>A, and del5395 were each found in only 5 patients — BRCA1 carriers were diagnosed notably younger. For carriers, the message reinforces the existing stratification: truncating CHEK2 variants (~2–2.7x breast cancer OR, 20–30% lifetime risk) carry substantially more clinical weight than I157T-class missense alleles (OR ~1.3), and in Central/Eastern European populations CHEK2 is now detected at least as often as BRCA1 on panel testing.
+Link: https://doi.org/10.3390/cimb48121267 (DOI: 10.3390/cimb48121267)
 <!--END_LATEST_REPORT-->
 
 ## Report Archive
